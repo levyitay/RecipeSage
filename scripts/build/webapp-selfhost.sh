@@ -1,4 +1,6 @@
 #!/bin/bash
+# Local linux/amd64 build & push helper. For multi-arch (amd64 + arm64) releases,
+# use the GitHub Actions workflow `.github/workflows/publish-selfhost-docker.yml`.
 
 set -euo pipefail
 
